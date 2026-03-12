@@ -13,7 +13,7 @@
 ## About Me
 
 - AI Engineer passionate about solving real-world problems with data and machine learning
-- Interested in **Computer Vision**, **NLP**, **LLMs**, **OCR**, and **production AI systems**
+- Interested in **Computer Vision**.
 - Building with a focus on **practical impact**, not just experiments
 - Comfortable turning ideas into deployable products using modern ML and backend tools
 
