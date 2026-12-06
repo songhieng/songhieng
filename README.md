@@ -1,7 +1,7 @@
-<h1 align="center">Hi there, I'm Songhieng Van 👋</h1>
+<h1 align="center">Songhieng Van</h1>
 
 <p align="center">
-  AI Engineer • Computer Vision •  Data Science
+  AI Engineer • Computer Vision
 </p>
 
 <p align="center">
